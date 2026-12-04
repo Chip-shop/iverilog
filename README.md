@@ -1,3 +1,8 @@
+> **About this fork.** Chip-shop maintains the `crisp` branch as a heavily
+> customized fork for the Crisp verification toolchain. For the official
+> upstream project, use [`steveicarus/iverilog`](https://github.com/steveicarus/iverilog). The `master`
+> branch tracks upstream.
+
 # The ICARUS Verilog Compilation System
 
 Copyright 2000-2026 Stephen Williams
